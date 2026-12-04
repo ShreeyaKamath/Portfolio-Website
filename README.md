@@ -14,8 +14,8 @@
   <a href="https://github.com/ShreeyaKamath"><img src="https://komarev.com/ghpvc/?username=ShreeyaKamath&label=visitors&color=536d86&style=flat-square" alt="Profile visitors"></a>
 </p>
 
-<p align="center"><strong><a href="https://shreeyakamath.github.io/ShreeyaKamath/">Open the interactive portfolio</a></strong><br>
-<sub>Best on a desktop browser. The ocean ripples and project constellations live on the website, not in this README.</sub></p>
+<p align="center">Click the link below to open the live portfolio in your browser and explore the animated ocean and project constellations.<br>
+<strong><a href="https://shreeyakamath.github.io/Portfolio-Website/">Open the interactive portfolio</a></strong></p>
 
 ## About me
 
